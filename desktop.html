@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ArenaCash — Primeira Aplicação em 3 Passos (Desktop)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="desktop.css">
+</head>
+<body>
+<div class="page">
+
+  <!-- ── Page Header (rótulo do protótipo) ── -->
+  <header class="page-header">
+    <div class="page-logo">
+      <span class="ac-a">A</span><span class="ac-w">arenacash</span>
+    </div>
+    <span class="page-subtitle">Protótipo Desktop · Iniciativa "Primeira Aplicação em 3 Passos" · Q2 2026</span>
+    <span class="pa-credit">Product Arena</span>
+  </header>
+
+  <div class="screens-stack">
+
+    <!-- ════════════════════════════════════════════
+         TELA 1 — PERFIL & VALOR
+    ════════════════════════════════════════════ -->
+    <div class="screen-section">
+      <div class="screen-meta">
+        <span class="screen-num">Tela 1</span>
+        <strong>Perfil &amp; Valor</strong>
+        <p>— Usuário escolhe perfil de risco e digita o valor. Seleção contextual no painel lateral.</p>
+      </div>
+
+      <div class="desktop-frame">
+
+        <!-- Top Nav -->
+        <nav class="desktop-topnav">
+          <div class="tn-logo">
+            <span class="tn-a">A</span><span class="tn-w">arenacash</span>
+          </div>
+          <div class="tn-divider"></div>
+          <div class="tn-breadcrumb">
+            <span>Investir</span>
+            <span class="tn-breadcrumb-sep">›</span>
+            <span class="tn-breadcrumb-current">Primeira Aplicação</span>
+          </div>
+          <div class="tn-actions">
+            <span class="tn-help">Preciso de ajuda</span>
+            <button class="tn-icon-btn" aria-label="Fechar">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+              </svg>
+            </button>
+          </div>
+        </nav>
+
+        <!-- Step Progress -->
+        <div class="step-progress-bar">
+          <div class="step-item active">
+            <div class="step-circle">1</div>
+            <span class="step-label">Seu perfil</span>
+          </div>
+          <div class="step-connector"></div>
+          <div class="step-item">
+            <div class="step-circle">2</div>
+            <span class="step-label">Produto ideal</span>
+          </div>
+          <div class="step-connector"></div>
+          <div class="step-item">
+            <div class="step-circle">3</div>
+            <span class="step-label">Confirmação</span>
+          </div>
+        </div>
+
+        <!-- Content -->
+        <div class="desktop-content">
+          <div class="grid-60-40">
+
+            <!-- Left column -->
+            <div>
+              <h1 class="display-title">Qual seu perfil de investidor?</h1>
+              <p class="lead-text">Isso ajuda a gente a sugerir o produto certo pra você. Você pode mudar o perfil a qualquer momento.</p>
+
+              <div class="profile-cards-desktop">
+
+                <!-- Conservador (selecionado) -->
+                <div class="profile-card-desktop selected">
+                  <div class="pc-icon">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 22s8-4 8-10V5l-8-2-8 2v7c0 6 8 10 8 10z"/>
+                    </svg>
+                  </div>
+                  <span class="pc-name">Conservador</span>
+                  <span class="pc-desc">Prefiro segurança e previsibilidade no rendimento.</span>
+                  <span class="pc-tag">CDB · LCI · Tesouro</span>
+                </div>
+
+                <!-- Moderado -->
+                <div class="profile-card-desktop">
+                  <div class="pc-icon">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="12" y1="1" x2="12" y2="23"/>
+                      <path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/>
+                    </svg>
+                  </div>
+                  <span class="pc-name">Moderado</span>
+                  <span class="pc-desc">Aceito algum risco em troca de retorno maior.</span>
+                  <span class="pc-tag">Fundos · Debêntures</span>
+                </div>
+
+                <!-- Arrojado -->
+                <div class="profile-card-desktop">
+                  <div class="pc-icon">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/>
+                      <polyline points="17 6 23 6 23 12"/>
+                    </svg>
+                  </div>
+                  <span class="pc-name">Arrojado</span>
+                  <span class="pc-desc">Quero maximizar o retorno e aceito volatilidade.</span>
+                  <span class="pc-tag">Ações · Cripto · ETFs</span>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- Right column: Input Panel -->
+            <div class="input-panel">
+              <span class="panel-title">Quanto você quer investir?</span>
+
+              <div>
+                <label class="field-label">Valor da aplicação</label>
+                <div class="field-input-mock">
+                  <span class="field-currency">R$</span>
+                  <span class="field-amount">500,00</span>
+                </div>
+                <div class="field-hint-row" style="margin-top: 6px;">
+                  <span class="field-hint">Mínimo R$ 100,00</span>
+                  <span class="field-hint">Saldo: R$ 2.480,00</span>
+                </div>
+              </div>
+
+              <div>
+                <label class="field-label">Valores rápidos</label>
+                <div class="quick-values">
+                  <button class="quick-val-btn">R$ 100</button>
+                  <button class="quick-val-btn selected">R$ 500</button>
+                  <button class="quick-val-btn">R$ 1.000</button>
+                  <button class="quick-val-btn">R$ 5.000</button>
+                </div>
+              </div>
+
+              <button class="btn-primary full-width">Ver sugestões →</button>
+              <p class="panel-note">Você pode alterar o valor antes de confirmar</p>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="pa-screen-credit">Product Arena</div>
+
+      </div><!-- /desktop-frame -->
+    </div><!-- /screen-section -->
+
+
+    <!-- ════════════════════════════════════════════
+         TELA 2 — PRODUTO SUGERIDO
+    ════════════════════════════════════════════ -->
+    <div class="screen-section">
+      <div class="screen-meta">
+        <span class="screen-num">Tela 2</span>
+        <strong>Produto Sugerido</strong>
+        <p>— CDB em destaque com projeção visual. Alternativas na coluna direita com CTA para avançar.</p>
+      </div>
+
+      <div class="desktop-frame">
+
+        <!-- Top Nav -->
+        <nav class="desktop-topnav">
+          <div class="tn-logo">
+            <span class="tn-a">A</span><span class="tn-w">arenacash</span>
+          </div>
+          <div class="tn-divider"></div>
+          <div class="tn-breadcrumb">
+            <span>Investir</span>
+            <span class="tn-breadcrumb-sep">›</span>
+            <span class="tn-breadcrumb-current">Primeira Aplicação</span>
+          </div>
+          <div class="tn-actions">
+            <span class="tn-help">Preciso de ajuda</span>
+            <button class="tn-icon-btn" aria-label="Fechar">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+              </svg>
+            </button>
+          </div>
+        </nav>
+
+        <!-- Step Progress — passo 1 completo -->
+        <div class="step-progress-bar">
+          <div class="step-item complete">
+            <div class="step-circle">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+            </div>
+            <span class="step-label">Seu perfil</span>
+          </div>
+          <div class="step-connector done"></div>
+          <div class="step-item active">
+            <div class="step-circle">2</div>
+            <span class="step-label">Produto ideal</span>
+          </div>
+          <div class="step-connector"></div>
+          <div class="step-item">
+            <div class="step-circle">3</div>
+            <span class="step-label">Confirmação</span>
+          </div>
+        </div>
+
+        <!-- Content -->
+        <div class="desktop-content">
+
+          <!-- Section header -->
+          <div class="section-header">
+            <div class="context-chip">
+              <span class="chip-dot"></span>
+              Conservador · R$ 500,00
+            </div>
+            <h1 class="display-title">Encontramos o produto ideal</h1>
+            <p class="lead-text" style="margin-bottom: 0;">Selecionamos a melhor opção para o seu perfil. Você pode comparar com outras alternativas antes de decidir.</p>
+          </div>
+
+          <div class="grid-featured">
+
+            <!-- Left: Featured Product -->
+            <div>
+              <div class="featured-card-desktop">
+                <div class="badge-recommended">Recomendado para você</div>
+
+                <div class="featured-header">
+                  <div>
+                    <span class="invest-type-label">CDB</span>
+                    <div class="invest-bank-name">Banco Inter</div>
+                  </div>
+                  <div class="big-rate">
+                    <span class="rate-display">12,0%</span>
+                    <span class="rate-unit">&nbsp;a.a.</span>
+                  </div>
+                </div>
+
+                <div class="invest-tags">
+                  <span class="tag featured-tag">112% CDI</span>
+                  <span class="tag">12 meses</span>
+                  <span class="tag">Garantia FGC</span>
+                  <span class="tag">Renda Fixa</span>
+                </div>
+
+                <div class="projection-box">
+                  <div class="proj-col">
+                    <span class="proj-label">Você aplica</span>
+                    <span class="proj-amount">R$ 500,00</span>
+                  </div>
+                  <span class="proj-arrow">→</span>
+                  <div class="proj-col">
+                    <span class="proj-label">Estimativa em 12 meses</span>
+                    <span class="proj-return">R$ 548,00</span>
+                    <span class="proj-gain">+R$ 48,00 líquido de IR</span>
+                  </div>
+                </div>
+
+                <a class="btn-link">
+                  Saiba mais sobre esse produto
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M5 12h14"/><path d="M12 5l7 7-7 7"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+
+            <!-- Right: Alternatives + CTA -->
+            <div class="alt-column">
+              <span class="section-label">Outras opções</span>
+
+              <!-- LCI -->
+              <div class="invest-card">
+                <div class="invest-header">
+                  <div>
+                    <span class="invest-type-label">LCI</span>
+                    <div class="invest-bank">BTG Pactual</div>
+                  </div>
+                  <div class="invest-rate">
+                    <span class="rate-num">10,2%</span>
+                    <span class="rate-unit-sm">&nbsp;a.a.</span>
+                  </div>
+                </div>
+                <div class="invest-tags">
+                  <span class="tag">95% CDI</span>
+                  <span class="tag">Isento de IR</span>
+                  <span class="tag">12 meses</span>
+                </div>
+              </div>
+
+              <!-- Tesouro -->
+              <div class="invest-card">
+                <div class="invest-header">
+                  <div>
+                    <span class="invest-type-label">Tesouro</span>
+                    <div class="invest-bank">Tesouro Selic 2029</div>
+                  </div>
+                  <div class="invest-rate">
+                    <span class="rate-num">10,8%</span>
+                    <span class="rate-unit-sm">&nbsp;a.a.</span>
+                  </div>
+                </div>
+                <div class="invest-tags">
+                  <span class="tag">SELIC + 0,05%</span>
+                  <span class="tag">Alta liquidez</span>
+                </div>
+              </div>
+
+              <div class="cta-area">
+                <button class="btn-primary full-width">Investir em CDB →</button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="pa-screen-credit">Product Arena</div>
+
+      </div><!-- /desktop-frame -->
+    </div><!-- /screen-section -->
+
+
+    <!-- ════════════════════════════════════════════
+         TELA 3 — CONFIRMAÇÃO
+    ════════════════════════════════════════════ -->
+    <div class="screen-section">
+      <div class="screen-meta">
+        <span class="screen-num">Tela 3</span>
+        <strong>Confirmação</strong>
+        <p>— Detalhes na coluna esquerda. Painel de confirmação sticky na direita com CTA e estimativa.</p>
+      </div>
+
+      <div class="desktop-frame">
+
+        <!-- Top Nav -->
+        <nav class="desktop-topnav">
+          <div class="tn-logo">
+            <span class="tn-a">A</span><span class="tn-w">arenacash</span>
+          </div>
+          <div class="tn-divider"></div>
+          <div class="tn-breadcrumb">
+            <span>Investir</span>
+            <span class="tn-breadcrumb-sep">›</span>
+            <span class="tn-breadcrumb-current">Primeira Aplicação</span>
+          </div>
+          <div class="tn-actions">
+            <span class="tn-help">Preciso de ajuda</span>
+            <button class="tn-icon-btn" aria-label="Fechar">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+              </svg>
+            </button>
+          </div>
+        </nav>
+
+        <!-- Step Progress — passos 1 e 2 completos -->
+        <div class="step-progress-bar">
+          <div class="step-item complete">
+            <div class="step-circle">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+            </div>
+            <span class="step-label">Seu perfil</span>
+          </div>
+          <div class="step-connector done"></div>
+          <div class="step-item complete">
+            <div class="step-circle">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+            </div>
+            <span class="step-label">Produto ideal</span>
+          </div>
+          <div class="step-connector done"></div>
+          <div class="step-item active">
+            <div class="step-circle">3</div>
+            <span class="step-label">Confirmação</span>
+          </div>
+        </div>
+
+        <!-- Content -->
+        <div class="desktop-content">
+          <div class="grid-confirm">
+
+            <!-- Left: Summary Details -->
+            <div>
+              <h1 class="display-title">Revise antes de confirmar</h1>
+              <p class="lead-text">Confira os detalhes da sua aplicação. Você pode voltar e editar se necessário.</p>
+
+              <div class="summary-card">
+                <div class="summary-header">
+                  <span class="summary-type-label">CDB</span>
+                  <span class="summary-bank">Banco Inter</span>
+                </div>
+                <div class="summary-rows">
+                  <div class="summary-row">
+                    <span class="sr-label">Valor aplicado</span>
+                    <span class="sr-value mono">R$ 500,00</span>
+                  </div>
+                  <div class="summary-row">
+                    <span class="sr-label">Rentabilidade</span>
+                    <span class="sr-value">112% CDI · 12,0% a.a.</span>
+                  </div>
+                  <div class="summary-row">
+                    <span class="sr-label">Vencimento</span>
+                    <span class="sr-value">12 meses · abr/2027</span>
+                  </div>
+                  <div class="summary-row">
+                    <span class="sr-label">Garantia</span>
+                    <span class="sr-value">FGC até R$ 250.000</span>
+                  </div>
+                  <div class="summary-row">
+                    <span class="sr-label">Liquidez</span>
+                    <span class="sr-value">No vencimento</span>
+                  </div>
+                  <div class="summary-row">
+                    <span class="sr-label">Tributação</span>
+                    <span class="sr-value">IR 20% (tabela regressiva, até 2 anos)</span>
+                  </div>
+                </div>
+                <div class="summary-divider"></div>
+                <div class="summary-projection-block">
+                  <div class="summary-proj-row">
+                    <span class="sr-label">Rendimento bruto estimado</span>
+                    <span class="sr-value mono">R$ 60,00</span>
+                  </div>
+                  <div class="summary-proj-row">
+                    <span class="sr-label">IR estimado (20%)</span>
+                    <span class="sr-value mono">− R$ 12,00</span>
+                  </div>
+                  <div class="summary-proj-row">
+                    <span class="sr-label">Rendimento líquido estimado</span>
+                    <span class="sr-value success mono">+ R$ 48,00</span>
+                  </div>
+                  <div class="summary-proj-row">
+                    <span class="sr-label">Valor final estimado</span>
+                    <span class="sr-value large mono">R$ 548,00</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="info-note">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/>
+                  <line x1="12" y1="8" x2="12" y2="12"/>
+                  <line x1="12" y1="16" x2="12.01" y2="16"/>
+                </svg>
+                Valores estimados com base na taxa atual de 112% CDI. Rentabilidade passada não garante rentabilidade futura. O rendimento pode variar conforme variações na taxa CDI.
+              </div>
+            </div>
+
+            <!-- Right: Confirm Panel (sticky) -->
+            <div class="confirm-panel">
+              <div class="confirm-panel-header">
+                <span class="cp-label">Você está investindo</span>
+                <div class="cp-amount">R$ 500,00</div>
+                <div class="cp-product">
+                  <span class="cp-product-name">CDB · Banco Inter</span>
+                  <span class="cp-rate">12,0% a.a.</span>
+                </div>
+              </div>
+
+              <div class="confirm-panel-body">
+                <div class="cp-row">
+                  <span class="cp-row-label">Vencimento</span>
+                  <span class="cp-row-value">abr/2027</span>
+                </div>
+                <div class="cp-row">
+                  <span class="cp-row-label">Garantia FGC</span>
+                  <span class="cp-row-value">✓ Sim</span>
+                </div>
+                <div class="cp-divider"></div>
+                <div class="cp-row">
+                  <span class="cp-row-label">Estimativa líquida</span>
+                  <span class="cp-row-value success">+ R$ 48,00</span>
+                </div>
+                <div class="cp-row">
+                  <span class="cp-row-label">Valor final estimado</span>
+                  <span class="cp-row-value big">R$ 548,00</span>
+                </div>
+              </div>
+
+              <div class="confirm-panel-ctas">
+                <button class="btn-primary full-width">Confirmar R$ 500,00</button>
+                <button class="btn-secondary full-width">Voltar e editar</button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="pa-screen-credit">Product Arena</div>
+
+      </div><!-- /desktop-frame -->
+    </div><!-- /screen-section -->
+
+  </div><!-- /screens-stack -->
+
+  <footer class="page-footer">
+    Protótipo de produto · ArenaCash é uma empresa fictícia criada pela <strong>Product Arena</strong> para fins de treinamento
+  </footer>
+
+</div><!-- /page -->
+</body>
+</html>
